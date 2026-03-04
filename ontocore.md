@@ -34,4 +34,83 @@ It represents information as **triples**:
 
 Subject → Predicate → Object
 
-Example:
+RDF provides a standard way to describe relationships between resources and allows data to be represented as a **graph structure**.
+
+---
+
+## RDF Schema (RDFS)
+
+**RDF Schema (RDFS)** extends RDF by providing mechanisms to describe the **structure of RDF data**.
+
+It allows us to define:
+
+- **Classes**
+- **Properties**
+- **Hierarchies between classes**
+- **Relationships between properties**
+
+RDFS helps provide **basic semantics** for RDF data.
+
+---
+
+## Metadata Representation
+
+Semantic Web technologies are widely used to represent **metadata**.  
+Metadata describes information about data, such as:
+
+- Authors of a paper
+- Publication dates
+- Relationships between concepts
+- Dataset descriptions
+
+Technologies like **RDF and RDFS** provide a standard way to model this metadata.
+
+---
+
+## OWL (Web Ontology Language)
+
+**OWL** is a more expressive language used to define **ontologies**.
+
+An ontology describes:
+
+- Concepts in a domain
+- Relationships between concepts
+- Constraints and logical rules
+
+OWL allows more complex modeling than RDF or RDFS.
+
+---
+
+## Reasoning with OWL
+
+One important feature of OWL is **reasoning**.
+
+Reasoners can automatically infer new knowledge from existing data.
+
+For example:
+
+If:
+- All professors are researchers  
+- Alice is a professor  
+
+Then a reasoner can infer:
+- Alice is a researcher
+
+Reasoning helps discover **implicit knowledge** in a dataset.
+
+---
+
+## SPARQL Query Language
+
+**SPARQL** is the query language used for retrieving data from RDF graphs.
+
+It works similarly to SQL but is designed for **graph-based data**.
+
+Example query:
+
+```sparql
+SELECT ?author
+WHERE {
+  ?paper ex:writtenBy ?author .
+}
+
