@@ -1,4 +1,4 @@
-# Semantic Web Learning Notes
+# Semantic Web Learning NoteS
 
 This repository contains my personal notes and learning progress while studying **Semantic Web technologies**.  
 The goal is to document important concepts, ideas, and tools in a simple way as I explore this field during my research.
