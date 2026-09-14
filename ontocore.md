@@ -17,7 +17,7 @@ The main idea is to represent knowledge in a structured form so that machines ca
 ## Basic Terminology
 
 Understanding the vocabulary used in Semantic Web technologies is important.  
-Some common terms include:
+Some common terms includE:
 
 - **Resource** – Any identifiable entity (person, paper, dataset, etc.)
 - **URI (Uniform Resource Identifier)** – A unique identifier used to name resources
